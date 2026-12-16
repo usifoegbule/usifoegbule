@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Usifo Egbule 👋
 
-<!--
-**usifoegbule/usifoegbule** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | Open-Source Contributor in Training
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm building my knowledge and practical skills in software engineering, with a particular interest in open-source development, problem-solving and collaborative technology projects.
+
+### 🌱 Currently Learning
+- Python programming
+- Git and GitHub
+- Software development fundamentals
+- Open-source collaboration
+
+### 🎓 Educational Background
+- MSc Public Health
+- BSc Applied Biochemistry
+
+### 💡 Professional Strengths
+- Analytical thinking
+- Research and problem-solving
+- Attention to detail
+- Communication and teamwork
+- Technical documentation
+
+### 🎯 My Goals
+- Build practical programming projects.
+- Develop my software engineering skills.
+- Make meaningful open-source contributions.
+- Collaborate with developers around the world.
+
+### 🤝 Let's Connect
+I'm open to learning opportunities, collaboration and connecting with the developer community.
+
+Thanks for visiting my profile!
